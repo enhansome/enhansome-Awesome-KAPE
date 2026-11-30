@@ -33,8 +33,8 @@ In line with other Awesome GitHub repos, Awesome-KAPE serves as a curated list o
 
 #### Official GitHub repositories:
 
-* [KapeFiles](https://github.com/EricZimmerman/KapeFiles) ⭐ 898 | 🐛 13 | 📅 2026-11-14 - This repository contains all the Targets and Modules utilized by KAPE to collect and process forensic artifacts
-  * [KapeFiles GitHub Project](https://github.com/EricZimmerman/KapeFiles/projects/1) ⭐ 898 | 🐛 13 | 📅 2026-11-14
+* [KapeFiles](https://github.com/EricZimmerman/KapeFiles) ⭐ 898 | 🐛 14 | 📅 2026-11-14 - This repository contains all the Targets and Modules utilized by KAPE to collect and process forensic artifacts
+  * [KapeFiles GitHub Project](https://github.com/EricZimmerman/KapeFiles/projects/1) ⭐ 898 | 🐛 14 | 📅 2026-11-14
 * [KapeDocs](https://github.com/EricZimmerman/KapeDocs) ⭐ 51 | 🐛 0 | 🌐 HTML | 📅 2026-02-11 - This repository serves as the backend for KAPE's Official Documentation, linked [here](https://ericzimmerman.github.io/KapeDocs/)
 
 #### Community KAPE-related GitHub repositories:
@@ -73,12 +73,12 @@ The command line versions of [Eric Zimmerman's Tools](https://ericzimmerman.gith
 
 #### Official GitHub repositories:
 
-* [EvtxECmd](https://github.com/EricZimmerman/evtx) ⭐ 380 | 🐛 0 | 🌐 C# | 📅 2026-11-29
-  * Namely, [Maps](https://github.com/EricZimmerman/evtx/tree/master/evtx/Maps) ⭐ 380 | 🐛 0 | 🌐 C# | 📅 2026-11-29 where EvtxECmd Maps are located
-    * [EvtxECmd GitHub Project](https://github.com/EricZimmerman/evtx/projects/1) ⭐ 380 | 🐛 0 | 🌐 C# | 📅 2026-11-29
+* [EvtxECmd](https://github.com/EricZimmerman/evtx) ⭐ 381 | 🐛 0 | 🌐 C# | 📅 2026-11-30
+  * Namely, [Maps](https://github.com/EricZimmerman/evtx/tree/master/evtx/Maps) ⭐ 381 | 🐛 0 | 🌐 C# | 📅 2026-11-30 where EvtxECmd Maps are located
+    * [EvtxECmd GitHub Project](https://github.com/EricZimmerman/evtx/projects/1) ⭐ 381 | 🐛 0 | 🌐 C# | 📅 2026-11-30
 * [LECmd](https://github.com/EricZimmerman/LECmd) ⭐ 351 | 🐛 0 | 🌐 C# | 📅 2026-11-28
 * [MFTECmd](https://github.com/EricZimmerman/MFTECmd) ⭐ 346 | 🐛 0 | 🌐 C# | 📅 2026-11-21
-* [PECmd](https://github.com/EricZimmerman/PECmd) ⭐ 315 | 🐛 0 | 🌐 C# | 📅 2026-11-28
+* [PECmd](https://github.com/EricZimmerman/PECmd) ⭐ 316 | 🐛 0 | 🌐 C# | 📅 2026-11-28
 * [RECmd](https://github.com/EricZimmerman/RECmd) ⭐ 189 | 🐛 0 | 🌐 Rebol | 📅 2026-11-21
   * Namely, [BatchExamples](https://github.com/EricZimmerman/RECmd/tree/master/BatchExamples) ⭐ 189 | 🐛 0 | 🌐 Rebol | 📅 2026-11-21 where Batch Files are
     * [RECmd Kroll Batch GitHub Project](https://github.com/EricZimmerman/RECmd/projects/1) ⭐ 189 | 🐛 0 | 🌐 Rebol | 📅 2026-11-21
@@ -195,4 +195,4 @@ The command line versions of [Eric Zimmerman's Tools](https://ericzimmerman.gith
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
