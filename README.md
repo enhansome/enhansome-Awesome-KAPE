@@ -73,30 +73,30 @@ The command line versions of [Eric Zimmerman's Tools](https://ericzimmerman.gith
 
 #### Official GitHub repositories:
 
-* [EvtxECmd](https://github.com/EricZimmerman/evtx) ⭐ 381 | 🐛 0 | 🌐 C# | 📅 2026-11-30
-  * Namely, [Maps](https://github.com/EricZimmerman/evtx/tree/master/evtx/Maps) ⭐ 381 | 🐛 0 | 🌐 C# | 📅 2026-11-30 where EvtxECmd Maps are located
-    * [EvtxECmd GitHub Project](https://github.com/EricZimmerman/evtx/projects/1) ⭐ 381 | 🐛 0 | 🌐 C# | 📅 2026-11-30
+* [EvtxECmd](https://github.com/EricZimmerman/evtx) ⭐ 381 | 🐛 1 | 🌐 C# | 📅 2026-12-01
+  * Namely, [Maps](https://github.com/EricZimmerman/evtx/tree/master/evtx/Maps) ⭐ 381 | 🐛 1 | 🌐 C# | 📅 2026-12-01 where EvtxECmd Maps are located
+    * [EvtxECmd GitHub Project](https://github.com/EricZimmerman/evtx/projects/1) ⭐ 381 | 🐛 1 | 🌐 C# | 📅 2026-12-01
 * [LECmd](https://github.com/EricZimmerman/LECmd) ⭐ 351 | 🐛 0 | 🌐 C# | 📅 2026-11-28
-* [MFTECmd](https://github.com/EricZimmerman/MFTECmd) ⭐ 346 | 🐛 0 | 🌐 C# | 📅 2026-11-21
+* [MFTECmd](https://github.com/EricZimmerman/MFTECmd) ⭐ 346 | 🐛 0 | 🌐 C# | 📅 2026-12-01
 * [PECmd](https://github.com/EricZimmerman/PECmd) ⭐ 316 | 🐛 0 | 🌐 C# | 📅 2026-11-28
-* [RECmd](https://github.com/EricZimmerman/RECmd) ⭐ 189 | 🐛 0 | 🌐 Rebol | 📅 2026-11-21
-  * Namely, [BatchExamples](https://github.com/EricZimmerman/RECmd/tree/master/BatchExamples) ⭐ 189 | 🐛 0 | 🌐 Rebol | 📅 2026-11-21 where Batch Files are
-    * [RECmd Kroll Batch GitHub Project](https://github.com/EricZimmerman/RECmd/projects/1) ⭐ 189 | 🐛 0 | 🌐 Rebol | 📅 2026-11-21
-  * Also, [RegistryPlugins](https://github.com/EricZimmerman/RegistryPlugins) ⭐ 89 | 🐛 0 | 🌐 C# | 📅 2026-11-21 which are used by RECmd (and Registry Explorer) to generate more efficient/actionable output
-    * [Registry Explorer Plugins GitHub Project](https://github.com/EricZimmerman/RegistryPlugins/projects/1) ⭐ 89 | 🐛 0 | 🌐 C# | 📅 2026-11-21
-* [AmcacheParser](https://github.com/EricZimmerman/AmcacheParser) ⭐ 163 | 🐛 0 | 🌐 C# | 📅 2026-11-21
-* [bstrings](https://github.com/EricZimmerman/bstrings) ⭐ 152 | 🐛 0 | 🌐 C# | 📅 2026-11-28
-* [AppCompatCacheParser](https://github.com/EricZimmerman/AppCompatCacheParser) ⭐ 130 | 🐛 0 | 🌐 C# | 📅 2026-11-21
-* [JLECmd](https://github.com/EricZimmerman/JLECmd) ⭐ 125 | 🐛 0 | 🌐 C# | 📅 2026-11-21
-* [RBCmd](https://github.com/EricZimmerman/RBCmd) ⭐ 64 | 🐛 0 | 🌐 C# | 📅 2026-11-21
-* [SQLECmd](https://github.com/EricZimmerman/SQLECmd) ⭐ 61 | 🐛 0 | 🌐 C# | 📅 2026-11-21
-  * Namely, [Maps](https://github.com/EricZimmerman/SQLECmd/tree/master/SQLMap/Maps) ⭐ 61 | 🐛 0 | 🌐 C# | 📅 2026-11-21 where SQLECmd Maps are located
-    * [SQLECmd GitHub Project](https://github.com/EricZimmerman/SQLECmd/projects/1) ⭐ 61 | 🐛 0 | 🌐 C# | 📅 2026-11-21
-* [SrumECmd](https://github.com/EricZimmerman/Srum) ⭐ 56 | 🐛 0 | 🌐 C# | 📅 2026-11-21
+* [RECmd](https://github.com/EricZimmerman/RECmd) ⭐ 189 | 🐛 1 | 🌐 Rebol | 📅 2026-12-01
+  * Namely, [BatchExamples](https://github.com/EricZimmerman/RECmd/tree/master/BatchExamples) ⭐ 189 | 🐛 1 | 🌐 Rebol | 📅 2026-12-01 where Batch Files are
+    * [RECmd Kroll Batch GitHub Project](https://github.com/EricZimmerman/RECmd/projects/1) ⭐ 189 | 🐛 1 | 🌐 Rebol | 📅 2026-12-01
+  * Also, [RegistryPlugins](https://github.com/EricZimmerman/RegistryPlugins) ⭐ 89 | 🐛 1 | 🌐 C# | 📅 2026-12-01 which are used by RECmd (and Registry Explorer) to generate more efficient/actionable output
+    * [Registry Explorer Plugins GitHub Project](https://github.com/EricZimmerman/RegistryPlugins/projects/1) ⭐ 89 | 🐛 1 | 🌐 C# | 📅 2026-12-01
+* [AmcacheParser](https://github.com/EricZimmerman/AmcacheParser) ⭐ 163 | 🐛 0 | 🌐 C# | 📅 2026-12-01
+* [bstrings](https://github.com/EricZimmerman/bstrings) ⭐ 152 | 🐛 0 | 🌐 C# | 📅 2026-12-01
+* [AppCompatCacheParser](https://github.com/EricZimmerman/AppCompatCacheParser) ⭐ 130 | 🐛 0 | 🌐 C# | 📅 2026-12-01
+* [JLECmd](https://github.com/EricZimmerman/JLECmd) ⭐ 125 | 🐛 0 | 🌐 C# | 📅 2026-12-01
+* [RBCmd](https://github.com/EricZimmerman/RBCmd) ⭐ 64 | 🐛 1 | 🌐 C# | 📅 2026-12-01
+* [SQLECmd](https://github.com/EricZimmerman/SQLECmd) ⭐ 61 | 🐛 0 | 🌐 C# | 📅 2026-12-01
+  * Namely, [Maps](https://github.com/EricZimmerman/SQLECmd/tree/master/SQLMap/Maps) ⭐ 61 | 🐛 0 | 🌐 C# | 📅 2026-12-01 where SQLECmd Maps are located
+    * [SQLECmd GitHub Project](https://github.com/EricZimmerman/SQLECmd/projects/1) ⭐ 61 | 🐛 0 | 🌐 C# | 📅 2026-12-01
+* [SrumECmd](https://github.com/EricZimmerman/Srum) ⭐ 56 | 🐛 0 | 🌐 C# | 📅 2026-12-01
 * [Registry Explorer Bookmarks GitHub Project](https://github.com/EricZimmerman/RegistryExplorerBookmarks/projects/1) ⭐ 46 | 🐛 0 | 📅 2026-10-22 are used only by Registry Explorer
-* [RecentFileCacheParser](https://github.com/EricZimmerman/RecentFileCacheParser) ⭐ 32 | 🐛 0 | 🌐 C# | 📅 2026-11-21
-* [WxTCmd](https://github.com/EricZimmerman/WxTCmd) ⭐ 26 | 🐛 0 | 🌐 C# | 📅 2026-11-21
-* [SumECmd](https://github.com/EricZimmerman/Sum) ⭐ 20 | 🐛 0 | 🌐 C# | 📅 2026-11-21
+* [RecentFileCacheParser](https://github.com/EricZimmerman/RecentFileCacheParser) ⭐ 32 | 🐛 0 | 🌐 C# | 📅 2026-12-01
+* [WxTCmd](https://github.com/EricZimmerman/WxTCmd) ⭐ 26 | 🐛 1 | 🌐 C# | 📅 2026-12-01
+* [SumECmd](https://github.com/EricZimmerman/Sum) ⭐ 20 | 🐛 1 | 🌐 C# | 📅 2026-12-01
 
 ## Updating KAPE and EZ Tools
 
@@ -195,4 +195,4 @@ The command line versions of [Eric Zimmerman's Tools](https://ericzimmerman.gith
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
