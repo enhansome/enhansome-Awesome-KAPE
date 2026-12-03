@@ -73,15 +73,15 @@ The command line versions of [Eric Zimmerman's Tools](https://ericzimmerman.gith
 
 #### Official GitHub repositories:
 
-* [EvtxECmd](https://github.com/EricZimmerman/evtx) ⭐ 381 | 🐛 1 | 🌐 C# | 📅 2026-12-01
-  * Namely, [Maps](https://github.com/EricZimmerman/evtx/tree/master/evtx/Maps) ⭐ 381 | 🐛 1 | 🌐 C# | 📅 2026-12-01 where EvtxECmd Maps are located
-    * [EvtxECmd GitHub Project](https://github.com/EricZimmerman/evtx/projects/1) ⭐ 381 | 🐛 1 | 🌐 C# | 📅 2026-12-01
-* [LECmd](https://github.com/EricZimmerman/LECmd) ⭐ 351 | 🐛 0 | 🌐 C# | 📅 2026-11-28
+* [EvtxECmd](https://github.com/EricZimmerman/evtx) ⭐ 381 | 🐛 2 | 🌐 C# | 📅 2026-12-01
+  * Namely, [Maps](https://github.com/EricZimmerman/evtx/tree/master/evtx/Maps) ⭐ 381 | 🐛 2 | 🌐 C# | 📅 2026-12-01 where EvtxECmd Maps are located
+    * [EvtxECmd GitHub Project](https://github.com/EricZimmerman/evtx/projects/1) ⭐ 381 | 🐛 2 | 🌐 C# | 📅 2026-12-01
+* [LECmd](https://github.com/EricZimmerman/LECmd) ⭐ 351 | 🐛 2 | 🌐 C# | 📅 2026-12-02
 * [MFTECmd](https://github.com/EricZimmerman/MFTECmd) ⭐ 346 | 🐛 0 | 🌐 C# | 📅 2026-12-01
-* [PECmd](https://github.com/EricZimmerman/PECmd) ⭐ 316 | 🐛 0 | 🌐 C# | 📅 2026-11-28
-* [RECmd](https://github.com/EricZimmerman/RECmd) ⭐ 189 | 🐛 1 | 🌐 Rebol | 📅 2026-12-01
-  * Namely, [BatchExamples](https://github.com/EricZimmerman/RECmd/tree/master/BatchExamples) ⭐ 189 | 🐛 1 | 🌐 Rebol | 📅 2026-12-01 where Batch Files are
-    * [RECmd Kroll Batch GitHub Project](https://github.com/EricZimmerman/RECmd/projects/1) ⭐ 189 | 🐛 1 | 🌐 Rebol | 📅 2026-12-01
+* [PECmd](https://github.com/EricZimmerman/PECmd) ⭐ 317 | 🐛 0 | 🌐 C# | 📅 2026-11-28
+* [RECmd](https://github.com/EricZimmerman/RECmd) ⭐ 190 | 🐛 1 | 🌐 Rebol | 📅 2026-12-01
+  * Namely, [BatchExamples](https://github.com/EricZimmerman/RECmd/tree/master/BatchExamples) ⭐ 190 | 🐛 1 | 🌐 Rebol | 📅 2026-12-01 where Batch Files are
+    * [RECmd Kroll Batch GitHub Project](https://github.com/EricZimmerman/RECmd/projects/1) ⭐ 190 | 🐛 1 | 🌐 Rebol | 📅 2026-12-01
   * Also, [RegistryPlugins](https://github.com/EricZimmerman/RegistryPlugins) ⭐ 89 | 🐛 1 | 🌐 C# | 📅 2026-12-01 which are used by RECmd (and Registry Explorer) to generate more efficient/actionable output
     * [Registry Explorer Plugins GitHub Project](https://github.com/EricZimmerman/RegistryPlugins/projects/1) ⭐ 89 | 🐛 1 | 🌐 C# | 📅 2026-12-01
 * [AmcacheParser](https://github.com/EricZimmerman/AmcacheParser) ⭐ 163 | 🐛 0 | 🌐 C# | 📅 2026-12-01
@@ -195,4 +195,4 @@ The command line versions of [Eric Zimmerman's Tools](https://ericzimmerman.gith
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-03._

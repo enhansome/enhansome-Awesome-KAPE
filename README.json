@@ -609,7 +609,7 @@
                             "language": "C#",
                             "license": "MIT",
                             "last_commit": "2026-12-01T22:46:59Z",
-                            "open_issues": 1,
+                            "open_issues": 2,
                             "owner": "EricZimmerman",
                             "repo": "evtx",
                             "stars": 381,
@@ -631,7 +631,7 @@
                         "language": "C#",
                         "license": "MIT",
                         "last_commit": "2026-12-01T22:46:59Z",
-                        "open_issues": 1,
+                        "open_issues": 2,
                         "owner": "EricZimmerman",
                         "repo": "evtx",
                         "stars": 381,
@@ -653,7 +653,7 @@
                     "language": "C#",
                     "license": "MIT",
                     "last_commit": "2026-12-01T22:46:59Z",
-                    "open_issues": 1,
+                    "open_issues": 2,
                     "owner": "EricZimmerman",
                     "repo": "evtx",
                     "stars": 381,
@@ -678,8 +678,8 @@
                     "id": 51476225,
                     "language": "C#",
                     "license": "MIT",
-                    "last_commit": "2026-11-28T17:51:47Z",
-                    "open_issues": 0,
+                    "last_commit": "2026-12-02T00:10:42Z",
+                    "open_issues": 2,
                     "owner": "EricZimmerman",
                     "repo": "LECmd",
                     "stars": 351,
@@ -728,7 +728,7 @@
                     "open_issues": 0,
                     "owner": "EricZimmerman",
                     "repo": "PECmd",
-                    "stars": 316,
+                    "stars": 317,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T16:51:37.161Z"
@@ -759,7 +759,7 @@
                             "open_issues": 1,
                             "owner": "EricZimmerman",
                             "repo": "RECmd",
-                            "stars": 189,
+                            "stars": 190,
                             "topics": []
                           },
                           "first_seen": "2026-08-28T16:51:37.161Z"
@@ -776,7 +776,7 @@
                         "open_issues": 1,
                         "owner": "EricZimmerman",
                         "repo": "RECmd",
-                        "stars": 189,
+                        "stars": 190,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T16:51:37.161Z"
@@ -836,7 +836,7 @@
                     "open_issues": 1,
                     "owner": "EricZimmerman",
                     "repo": "RECmd",
-                    "stars": 189,
+                    "stars": 190,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T16:51:37.161Z"
@@ -1201,7 +1201,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T22:59:30.849Z",
+    "last_updated": "2026-12-03T04:09:47.589Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of KAPE-related resources",
